@@ -40,4 +40,4 @@ You can check out the source of this page to see how that's done, and make sure 
 
 Have fun!
 
-[1]: /gorhgorh/go-baddy-v3/wiki/seqSpec
+[1]: /baddyteam/go-baddy-v3/wiki/seqSpec
