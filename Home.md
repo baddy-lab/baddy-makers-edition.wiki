@@ -1,7 +1,6 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
+[Sequence specs][1]
 ## Wiki features
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
@@ -11,7 +10,7 @@ The wiki itself is actually a git repository, which means you can clone it, edit
 Go ahead and try:
 
 ```
-$ git clone https://bitbucket.org/baddyteam/go-baddy-v3.git/wiki
+$ git clone https://gorhgorh@bitbucket.org/gorhgorh/baddyui.git/wiki
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
@@ -40,3 +39,5 @@ You can check out the source of this page to see how that's done, and make sure 
 
 
 Have fun!
+
+[1]: /gorhgorh/go-baddy-v3/wiki/seqSpec
