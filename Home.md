@@ -26,13 +26,13 @@ most of the api expect a json object, passed as the first url param value, using
 - [/network][3]
 - [/status][4]
 - [/set_speed][5]
-- [/config][6]
-- [/format_file_system][7]
+- /config
+- /format_file_system
 - [/playmodedump][8]
-- [/retainer_up][9]
-- [/retainer_down][10]
-- [/switch_forward][11]
-- [/switch_backward][12]
+- /retainer_up
+- /retainer_down
+- /switch_forward
+- /switch_backward
 
 ## Wiki features
 
