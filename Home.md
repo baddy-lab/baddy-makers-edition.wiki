@@ -27,7 +27,7 @@ most of the api expect a json object, passed as the first url param value, using
 - [/status][4]
 - [/set_speed][5]
 - [/config][6]
-- /format_file_system
+- [/format_file_system][7]
 - [/playmodedump][8]
 - /retainer_up
 - /retainer_down
