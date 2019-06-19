@@ -1,7 +1,6 @@
 # Intro
-this document describes the sequence string that baddy expects, detailed per endpoint
-
-[TOC / 2]
+this document describes the sequence string that baddy expects to get to play a sequence/abort current one.  
+You can either send a Sequence object or an Abort one.
 
 ## Sequence object
 #### sequence json object sample
@@ -11,6 +10,13 @@ this document describes the sequence string that baddy expects, detailed per end
     "Strokes": [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2 ],
     "Speeds": [ 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9 , 1],
     "LoopMode": 0
+}
+```
+
+#### abort object sample
+```json
+{
+    "Type": "ABT"
 }
 ```
 
