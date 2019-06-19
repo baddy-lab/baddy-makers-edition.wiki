@@ -1,5 +1,7 @@
-# Intro
-this document describes the sequence string that baddy expects to get to play a sequence/abort current one.  
+# Sequence endpoint 
+endpoint: /sequence
+
+This document describes the sequence string that baddy expects to get to play a sequence/abort current one.  
 You can either send a Sequence object or an Abort one.
 
 ## Sequence object
