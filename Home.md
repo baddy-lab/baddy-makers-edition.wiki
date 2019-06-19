@@ -19,6 +19,8 @@ ssid: Client-BADDY
 
 - [/sequence][1]
 - [/set_play_mode][2]
+- [/network][3]
+- [/status][4]
 
 ## Wiki features
 
@@ -29,3 +31,5 @@ You can check out the source of this page to see how that's done, and make sure 
 
 [1]: /baddyteam/go-baddy-v3/wiki/Sequence
 [2]: /baddyteam/go-baddy-v3/wiki/SetPlaymode
+[3]: /baddyteam/go-baddy-v3/wiki/Network
+[4]: /baddyteam/go-baddy-v3/wiki/status
