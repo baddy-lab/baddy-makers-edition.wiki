@@ -14,8 +14,8 @@ this document describes the sequence string that baddy expects, detailed per end
 }
 ```
 
-__Strokes__ get values from 1 to 9, 0 when no strokes configured
-__Speeds__ get values from 0 to 5
+__Strokes__ get values from 1 to 9, 0 when no strokes configured.  
+__Speeds__ get values from 0 to 5.
 
 - Speed 0 stands for every 0.5 sec
 - Speed 1 stands for every 1 sec
