@@ -15,7 +15,11 @@ ip: 192.168.1.2
 ip: baddy.local
 ssid: Client-BADDY
 
-## Endpoints
+## api calls
+
+most of the api expect a json object, passed as the first url param value, using URI encoding, unless the api description state otherwise (see /network)
+
+## Endpoints list
 
 - [/sequence][1]
 - [/set_play_mode][2]
