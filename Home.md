@@ -48,7 +48,7 @@ You can check out the source of this page to see how that's done, and make sure 
 [5]: /baddyteam/go-baddy-v3/wiki/set_speed
 [6]: /baddyteam/go-baddy-v3/wiki/config
 [7]: /baddyteam/go-baddy-v3/wiki/format_file_system
-[8]: /baddyteam/go-baddy-v3/wiki/playmodedump
+[8]: /baddyteam/go-baddy-v3/wiki/Playmodedump
 [9]: /baddyteam/go-baddy-v3/wiki/retainer_up
 [10]: /baddyteam/go-baddy-v3/wiki/retainer_down
 [11]: /baddyteam/go-baddy-v3/wiki/switch_forward
