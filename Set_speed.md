@@ -35,5 +35,6 @@ __Speeds__ is a table that must include following attributes:
 - Speeds get values from 830 to 1350. Value below 830 make motor stop, value above 1350 can damage wheels, at your own risk
 
 #### set speed http request object sample
-
+```
 http://{baddy url}/set_speed?data=%7B%22PlayMode%22:0,%22Speeds%22:%5B800,800,1000,1000,900,900,750,1200,1200,1100,1100,1000,1000,900,900,1200,1100,950%5D%7D
+```
