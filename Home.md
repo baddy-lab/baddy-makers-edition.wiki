@@ -17,8 +17,8 @@ ssid: Client-BADDY
 
 ## Endpoints
 
-[/sequence][1]
-[/set_play_mode][2]
+- [/sequence][1]
+- [/set_play_mode][2]
 
 ## Wiki features
 
