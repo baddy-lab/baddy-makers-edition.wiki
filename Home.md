@@ -25,6 +25,14 @@ most of the api expect a json object, passed as the first url param value, using
 - [/set_play_mode][2]
 - [/network][3]
 - [/status][4]
+- [/set_speed][5]
+- [/config][6]
+- [/format_file_system][7]
+- [/playmodedump][8]
+- [/retainer_up][9]
+- [/retainer_down][10]
+- [/switch_forward][11]
+- [/switch_backward][12]
 
 ## Wiki features
 
@@ -37,3 +45,11 @@ You can check out the source of this page to see how that's done, and make sure 
 [2]: /baddyteam/go-baddy-v3/wiki/SetPlaymode
 [3]: /baddyteam/go-baddy-v3/wiki/Network
 [4]: /baddyteam/go-baddy-v3/wiki/Status
+[5]: /baddyteam/go-baddy-v3/wiki/set_speed
+[6]: /baddyteam/go-baddy-v3/wiki/config
+[7]: /baddyteam/go-baddy-v3/wiki/format_file_system
+[8]: /baddyteam/go-baddy-v3/wiki/playmodedump
+[9]: /baddyteam/go-baddy-v3/wiki/retainer_up
+[10]: /baddyteam/go-baddy-v3/wiki/retainer_down
+[11]: /baddyteam/go-baddy-v3/wiki/switch_forward
+[12]: /baddyteam/go-baddy-v3/wiki/switch_backward
