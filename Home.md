@@ -32,4 +32,4 @@ You can check out the source of this page to see how that's done, and make sure 
 [1]: /baddyteam/go-baddy-v3/wiki/Sequence
 [2]: /baddyteam/go-baddy-v3/wiki/SetPlaymode
 [3]: /baddyteam/go-baddy-v3/wiki/Network
-[4]: /baddyteam/go-baddy-v3/wiki/status
+[4]: /baddyteam/go-baddy-v3/wiki/Status
