@@ -29,10 +29,10 @@ most of the api expect a json object, passed as the first url param value, using
 - [/config][6]
 - [/format_file_system][7]
 - [/playmodedump][8]
-- /retainer_up
-- /retainer_down
-- /switch_forward
-- /switch_backward
+- [/retainer_up][9]
+- [/retainer_down][10]
+- [/switch_forward][11]
+- [/switch_backward][12]
 
 ## Wiki features
 
