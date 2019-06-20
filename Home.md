@@ -6,7 +6,7 @@ this wiki covers firmware V1, and V2 and the android / ios app in V3.x.x
 
 ## Generic information
 
-Baddy network configuration
+Baddy network configuration, yo
 
 ### V1
 ip: 192.168.1.2
