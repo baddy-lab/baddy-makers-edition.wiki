@@ -41,15 +41,15 @@ most of the api expect a json object, passed as the first url param value, using
 You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
 [lexers]: http://pygments.org/docs/lexers/
 
-[1]: /baddyteam/go-baddy-v3/wiki/Sequence
-[2]: /baddyteam/go-baddy-v3/wiki/SetPlaymode
-[3]: /baddyteam/go-baddy-v3/wiki/Network
-[4]: /baddyteam/go-baddy-v3/wiki/Status
-[5]: /baddyteam/go-baddy-v3/wiki/set_speed
-[6]: /baddyteam/go-baddy-v3/wiki/config
-[7]: /baddyteam/go-baddy-v3/wiki/format_file_system
-[8]: /baddyteam/go-baddy-v3/wiki/Playmodedump
-[9]: /baddyteam/go-baddy-v3/wiki/retainer_up
-[10]: /baddyteam/go-baddy-v3/wiki/retainer_down
-[11]: /baddyteam/go-baddy-v3/wiki/switch_forward
-[12]: /baddyteam/go-baddy-v3/wiki/switch_backward
+[1]: /baddy-lab/baddy-makers-edition/wiki/Sequence
+[2]: /baddy-lab/baddy-makers-edition/wiki/SetPlaymode
+[3]: /baddy-lab/baddy-makers-edition/wiki/Network
+[4]: /baddy-lab/baddy-makers-edition/wiki/Status
+[5]: /baddy-lab/baddy-makers-edition/wiki/set_speed
+[6]: /baddy-lab/baddy-makers-edition/wiki/config
+[7]: /baddy-lab/baddy-makers-edition/wiki/format_file_system
+[8]: /baddy-lab/baddy-makers-edition/wiki/Playmodedump
+[9]: /baddy-lab/baddy-makers-edition/wiki/retainer_up
+[10]: /baddy-lab/baddy-makers-edition/wiki/retainer_down
+[11]: /baddy-lab/baddy-makers-edition/wiki/switch_forward
+[12]: /baddy-lab/baddy-makers-edition/wiki/switch_backward
