@@ -6,8 +6,13 @@ Enables to both, test motor speed values (makes motors spin at required speeds),
 #### config json object sample
 ```json
 {
+<<<<<<< HEAD
     "Type": "",
     "testSpeeds": [845,920]
+=======
+    "Type": "FIRE",
+    "TestSpeeds": [845,920]
+>>>>>>> 6170980ff4fd2263e02a7dcd02ca73485c723fe7
 
 }
 ```
