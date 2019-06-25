@@ -7,7 +7,7 @@ Enables to both, test motor speed values (makes motors spin at required speeds),
 ```json
 {
     "Type": "",
-    "TestSpeeds": [845,920]
+    "testSpeeds": [845,920]
 
 }
 ```
